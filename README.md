@@ -39,17 +39,17 @@ Sistema para emissão e chamada de senhas em estabelecimentos. Atendentes usam o
 
 [Ver código e capturas](https://github.com/oenzoalmeida/queueflow) · [Acessar demonstração](https://queueflow-backend-oe.azurewebsites.net)
 
-### [PratoJá](https://github.com/oenzoalmeida/pratoja) · Cardápio e pedidos para restaurantes
+### [LedgerFlow](https://github.com/oenzoalmeida/ledgerflow) · Livro-razão e conciliação bancária
 
-[![Prévia do PratoJá](https://raw.githubusercontent.com/oenzoalmeida/pratoja/main/docs/screenshots/cardapio.png)](https://github.com/oenzoalmeida/pratoja#telas)
+[![Painel do LedgerFlow](https://raw.githubusercontent.com/oenzoalmeida/ledgerflow/main/docs/ledgerflow/evidence/screenshots/painel-1440.png)](https://github.com/oenzoalmeida/ledgerflow)
 
-Cardápio digital para restaurantes com personalização de pratos e acompanhamento de pedidos. Cada estabelecimento administra seus produtos e pedidos em um painel próprio.
+Plataforma multiorganização de livro-razão em partidas dobradas e conciliação bancária. Evoluiu do PratoJá, que deu origem ao repositório, e o histórico de commits foi preservado. Cada organização tem seus dados isolados, com papéis e permissões.
 
-**Stack:** Java, Spring Boot, Thymeleaf, PostgreSQL, Flyway.
+**Stack:** Java 21, Spring Boot, Thymeleaf, PostgreSQL, Flyway.
 
-**Aspectos técnicos:** regras de negócio, diferentes perfis de acesso, isolamento por loja e testes executados em CI.
+**Aspectos técnicos:** lançamentos contábeis, importação de extratos, conciliação por regras (heurística, sem automação total), relatórios, exportação, testes automatizados, verificação de acessibilidade e CI no GitHub Actions. Não há demonstração online; o código inclui Docker Compose e instruções para rodar localmente.
 
-[Ver código e capturas](https://github.com/oenzoalmeida/pratoja) · [Acessar demonstração](https://18.220.70.13.sslip.io)
+[Ver código e documentação](https://github.com/oenzoalmeida/ledgerflow)
 
 ### [EventPass](https://github.com/oenzoalmeida/eventpass) · Eventos e controle de presença
 
@@ -134,5 +134,4 @@ Desenvolvimento de aplicações web para necessidades operacionais e administrat
 - **GitHub:** [github.com/oenzoalmeida](https://github.com/oenzoalmeida)
 
 ---
-
 
