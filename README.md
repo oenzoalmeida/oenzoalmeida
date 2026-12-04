@@ -25,7 +25,17 @@ Tenho trabalhado principalmente com **Java, Spring Boot, JavaScript, React, Node
 
 ## Projetos em destaque
 
-Aqui estão cinco projetos que desenvolvi. Cada repositório reúne o código e a documentação. As demonstrações podem exigir login ou ficar temporariamente indisponíveis.
+Aqui estão seis projetos que desenvolvi. Cada repositório reúne o código e a documentação. As demonstrações podem exigir login ou ficar temporariamente indisponíveis.
+
+### [DevJourney](https://github.com/oenzoalmeida/devjourney) · Plataforma educacional de programação
+
+Plataforma gratuita e estática para aprender programação e Ciência da Computação: 12 trilhas e 60 desafios com correção automática, laboratórios interativos e visualizadores de algoritmos. Tudo roda no navegador, sem conta e sem servidor, com versão instalável que também funciona offline.
+
+**Stack:** JavaScript, HTML, CSS, Pyodide (Python em WebAssembly), sql.js (SQLite), Web Workers e Service Worker.
+
+**Aspectos técnicos:** execução real de JavaScript, Python e SQL em workers isolados por CSP, sem acesso à rede; pré-visualização de HTML sanitizada em iframe; testes de ponta a ponta, segurança, offline, acessibilidade e desempenho (Chromium e WebKit); CI no GitHub Actions; release 1.0.0 publicado.
+
+[Ver código e documentação](https://github.com/oenzoalmeida/devjourney) · [Acessar demonstração](https://devjourney-app.netlify.app)
 
 ### [QueueFlow](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
 
@@ -134,4 +144,3 @@ Desenvolvimento de aplicações web para necessidades operacionais e administrat
 - **GitHub:** [github.com/oenzoalmeida](https://github.com/oenzoalmeida)
 
 ---
-
