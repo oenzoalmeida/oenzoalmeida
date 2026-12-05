@@ -37,15 +37,15 @@ Plataforma educacional estática para aprender programação e Ciência da Compu
 
 [Ver código e documentação](https://github.com/oenzoalmeida/devjourney) · [Acessar demonstração](https://devjourney-app.netlify.app)
 
-### [RouteLab](https://routelab-self.vercel.app) · Laboratório de grafos e rotas
+### [RouteLab](https://github.com/oenzoalmeida/routelab) · Laboratório de grafos e rotas
 
-Laboratório interativo de rotas em grafos que roda inteiro no navegador: BFS, DFS, Dijkstra, A* e Bellman-Ford sobre cenários prontos ou grafos criados pelo visitante, com exportação e importação em JSON. Projeto em desenvolvimento ativo; o código está em revisão em PR aberto.
+Laboratório interativo de rotas em grafos que roda inteiro no navegador: BFS, DFS, Dijkstra, A* e Bellman-Ford sobre cenários prontos ou grafos criados pelo visitante, com exportação e importação em JSON.
 
-**Stack:** JavaScript, HTML e CSS, sem backend.
+**Stack:** TypeScript, React, Vite, Vitest e Playwright, sem backend.
 
-**Aspectos técnicos:** aplicação estática, cenários que isolam cada caso (pesos negativos, ciclo negativo, grafo desconexo, grade com obstáculos) e execução passo a passo com indicadores de vértices expandidos e arestas examinadas.
+**Aspectos técnicos:** aplicação estática, cenários que isolam cada caso (pesos negativos, ciclo negativo, grafo desconexo, grade com obstáculos) e execução passo a passo com indicadores de vértices expandidos e arestas examinadas; testes unitários e de ponta a ponta, e CI no GitHub Actions.
 
-[Acessar o laboratório](https://routelab-self.vercel.app) · [Acompanhar o PR aberto](https://github.com/oenzoalmeida/passaporte-area-51/pull/15)
+[Ver código e documentação](https://github.com/oenzoalmeida/routelab) · [Acessar o laboratório](https://routelab-self.vercel.app)
 
 ### [QueueFlow](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
 
