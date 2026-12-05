@@ -25,17 +25,27 @@ Tenho trabalhado principalmente com **Java, Spring Boot, JavaScript, React, Node
 
 ## Projetos em destaque
 
-Aqui estão seis projetos que desenvolvi. Cada repositório reúne o código e a documentação. As demonstrações podem exigir login ou ficar temporariamente indisponíveis.
+Aqui estão sete projetos que desenvolvi. Cada repositório reúne o código e a documentação. As demonstrações podem exigir login ou ficar temporariamente indisponíveis.
 
 ### [DevJourney](https://github.com/oenzoalmeida/devjourney) · Plataforma educacional de programação
 
-Plataforma gratuita e estática para aprender programação e Ciência da Computação: 12 trilhas e 60 desafios com correção automática, laboratórios interativos e visualizadores de algoritmos. Tudo roda no navegador, sem conta e sem servidor, com versão instalável que também funciona offline.
+Plataforma educacional estática para aprender programação e Ciência da Computação: 12 trilhas e 60 desafios com correção automática, laboratórios interativos e visualizadores de algoritmos. Tudo roda no navegador, sem conta e sem servidor, com versão instalável que também funciona offline.
 
 **Stack:** JavaScript, HTML, CSS, Pyodide (Python em WebAssembly), sql.js (SQLite), Web Workers e Service Worker.
 
 **Aspectos técnicos:** execução real de JavaScript, Python e SQL em workers isolados por CSP, sem acesso à rede; pré-visualização de HTML sanitizada em iframe; testes de ponta a ponta, segurança, offline, acessibilidade e desempenho (Chromium e WebKit); CI no GitHub Actions; release 1.0.0 publicado.
 
 [Ver código e documentação](https://github.com/oenzoalmeida/devjourney) · [Acessar demonstração](https://devjourney-app.netlify.app)
+
+### [RouteLab](https://routelab-self.vercel.app) · Laboratório de grafos e rotas
+
+Laboratório interativo de rotas em grafos que roda inteiro no navegador: BFS, DFS, Dijkstra, A* e Bellman-Ford sobre cenários prontos ou grafos criados pelo visitante, com exportação e importação em JSON. Projeto em desenvolvimento ativo; o código está em revisão em PR aberto.
+
+**Stack:** JavaScript, HTML e CSS, sem backend.
+
+**Aspectos técnicos:** aplicação estática, cenários que isolam cada caso (pesos negativos, ciclo negativo, grafo desconexo, grade com obstáculos) e execução passo a passo com indicadores de vértices expandidos e arestas examinadas.
+
+[Acessar o laboratório](https://routelab-self.vercel.app) · [Acompanhar o PR aberto](https://github.com/oenzoalmeida/passaporte-area-51/pull/15)
 
 ### [QueueFlow](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
 
@@ -53,25 +63,25 @@ Sistema para emissão e chamada de senhas em estabelecimentos. Atendentes usam o
 
 [![Painel do LedgerFlow](https://raw.githubusercontent.com/oenzoalmeida/ledgerflow/main/docs/ledgerflow/evidence/screenshots/painel-1440.png)](https://github.com/oenzoalmeida/ledgerflow)
 
-Plataforma multiorganização de livro-razão em partidas dobradas e conciliação bancária. Evoluiu do PratoJá, que deu origem ao repositório, e o histórico de commits foi preservado. Cada organização tem seus dados isolados, com papéis e permissões.
+Plataforma multiorganização de livro-razão em partidas dobradas e conciliação bancária, para pequenas organizações. Cada organização tem seus dados isolados, com papéis e permissões.
 
 **Stack:** Java 21, Spring Boot, Thymeleaf, PostgreSQL, Flyway.
 
-**Aspectos técnicos:** lançamentos contábeis, importação de extratos, conciliação por regras (heurística, sem automação total), relatórios, exportação, testes automatizados, verificação de acessibilidade e CI no GitHub Actions. Não há demonstração online; o código inclui Docker Compose e instruções para rodar localmente.
+**Aspectos técnicos:** lançamentos contábeis, importação de extratos, conciliação por regras (heurística, sem automação total), relatórios, exportação, testes automatizados, verificação de acessibilidade e CI no GitHub Actions. A demonstração pública roda com dados de exemplo, restaurados a cada reinício e a cada 3 horas; a hospedagem tem cota diária de CPU e de saída de dados, e o primeiro acesso após um período parado pode demorar. A conta de acesso está publicada no README.
 
-[Ver código e documentação](https://github.com/oenzoalmeida/ledgerflow)
+[Ver código e documentação](https://github.com/oenzoalmeida/ledgerflow) · [Acessar demonstração](https://ledgerflow-demo-oe-ecbweqg6engeg4hx.brazilsouth-01.azurewebsites.net)
 
-### [EventPass](https://github.com/oenzoalmeida/eventpass) · Eventos e controle de presença
+### [SyncFlow](https://github.com/oenzoalmeida/syncflow) · Fila de tarefas distribuída
 
-[![Prévia do EventPass](https://raw.githubusercontent.com/oenzoalmeida/eventpass/main/docs/screenshots/area-publica.png)](https://github.com/oenzoalmeida/eventpass#capturas-de-tela)
+[![Visão geral do SyncFlow](https://raw.githubusercontent.com/oenzoalmeida/syncflow/main/docs/syncflow/screenshots/desktop-visao-geral.png)](https://github.com/oenzoalmeida/syncflow)
 
-Sistema de inscrições em eventos com controle de vagas, ingressos por QR Code e registro de presença. Organizadores podem consultar relatórios e acompanhar a pontuação dos participantes.
+Plataforma distribuída de processamento de tarefas: filas com prioridades, agendamento, retentativas com backoff exponencial, recuperação de tarefas abandonadas, fila de falhas (DLQ) e painel responsivo. O PostgreSQL é a única infraestrutura de fila (FOR UPDATE SKIP LOCKED), sem Redis nem RabbitMQ.
 
-**Stack da versão principal:** TypeScript, React, Node.js e SQLite. Há uma migração para PostgreSQL (Neon) documentada em uma branch de homologação.
+**Stack:** Node.js, TypeScript, React e PostgreSQL.
 
-**Aspectos técnicos:** controle de vagas, prevenção de inscrições duplicadas, autorização por perfil e demonstração com dados fictícios.
+**Aspectos técnicos:** entrega pelo menos uma vez (at-least-once), sem promessa de exactly-once; chave de idempotência, heartbeat com lease, usuários com papéis e isolamento por organização; testes unitários e de integração com PostgreSQL real, experimentos reproduzíveis e CI no GitHub Actions. A demonstração pública usa dados de exemplo, apagados após 6 horas, com contas de operação e leitura publicadas no README; a primeira requisição após um período parado pode demorar.
 
-[Ver código e capturas](https://github.com/oenzoalmeida/eventpass) · [Explorar demonstração](https://eventpass.3.149.24.102.sslip.io/demo)
+[Ver código e capturas](https://github.com/oenzoalmeida/syncflow) · [Acessar demonstração](https://syncflow-demo-oe-bzgygpc9h0hub0h5.brazilsouth-01.azurewebsites.net)
 
 ### [AutoCiclo](https://github.com/oenzoalmeida/autociclo) · Histórico e manutenção de veículos
 
