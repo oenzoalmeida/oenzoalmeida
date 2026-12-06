@@ -9,7 +9,7 @@ Java · Spring Boot · JavaScript · React · PostgreSQL
 
 Desenvolvo aplicações web e sistemas internos. Tenho interesse especial em backend, arquitetura de software e inteligência artificial.
 
-[LinkedIn](https://www.linkedin.com/in/enzolara/) · [Portfólio](https://portfolio-enzo-almeida.vercel.app) · [Código do portfólio](https://github.com/oenzoalmeida/portfolio-enzo-almeida) · [Repositórios](https://github.com/oenzoalmeida?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/enzolara/) · [Portfólio](https://portfolio-enzo-almeida.pages.dev) · [Código do portfólio](https://github.com/oenzoalmeida/portfolio-enzo-almeida) · [Repositórios](https://github.com/oenzoalmeida?tab=repositories)
 
 </div>
 
@@ -45,7 +45,7 @@ Laboratório interativo de rotas em grafos que roda inteiro no navegador: BFS, D
 
 **Aspectos técnicos:** aplicação estática, cenários que isolam cada caso (pesos negativos, ciclo negativo, grafo desconexo, grade com obstáculos) e execução passo a passo com indicadores de vértices expandidos e arestas examinadas; testes unitários e de ponta a ponta, e CI no GitHub Actions.
 
-[Ver código e documentação](https://github.com/oenzoalmeida/routelab) · [Acessar o laboratório](https://routelab-self.vercel.app)
+[Ver código e documentação](https://github.com/oenzoalmeida/routelab) · [Acessar o laboratório](https://routelab-c6r.pages.dev)
 
 ### [QueueFlow](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
 
@@ -146,7 +146,7 @@ Desenvolvimento de aplicações web para necessidades operacionais e administrat
 
 ## Portfólio
 
-[Conheça meu portfólio online](https://portfolio-enzo-almeida.vercel.app) e consulte o [código-fonte no GitHub](https://github.com/oenzoalmeida/portfolio-enzo-almeida). O site está hospedado na Vercel. A disponibilidade das demonstrações depende de cada projeto.
+[Conheça meu portfólio online](https://portfolio-enzo-almeida.pages.dev) e consulte o [código-fonte no GitHub](https://github.com/oenzoalmeida/portfolio-enzo-almeida). O site está hospedado na Vercel. A disponibilidade das demonstrações depende de cada projeto.
 
 ## Contato
 
