@@ -146,7 +146,7 @@ Desenvolvimento de aplicações web para necessidades operacionais e administrat
 
 ## Portfólio
 
-[Conheça meu portfólio online](https://portfolio-enzo-almeida.pages.dev) e consulte o [código-fonte no GitHub](https://github.com/oenzoalmeida/portfolio-enzo-almeida). O site está hospedado na Vercel. A disponibilidade das demonstrações depende de cada projeto.
+[Conheça meu portfólio online](https://portfolio-enzo-almeida.pages.dev) e consulte o [código-fonte no GitHub](https://github.com/oenzoalmeida/portfolio-enzo-almeida). O site está hospedado na Cloudflare Pages. A disponibilidade das demonstrações depende de cada projeto.
 
 ## Contato
 
