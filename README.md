@@ -3,7 +3,7 @@
 ![Enzo Almeida em letras pixeladas](./assets/enzo-pixel-banner.svg)
 
 ### Enzo Almeida
-**Desenvolvedor de Software Júnior | Full Stack**
+**Desenvolvedor Full Stack**
 
 Java · Spring Boot · JavaScript · React · PostgreSQL
 
