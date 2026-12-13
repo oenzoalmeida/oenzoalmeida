@@ -113,9 +113,9 @@ Sistema que analisa fotos ou vídeos de kits e compara os objetos detectados com
 | Projeto | O que explora |
 | :--- | :--- |
 | [TaskFlow](https://github.com/oenzoalmeida/taskflow) | Tarefas, autenticação, API e persistência de dados |
-| [Consumo de Energia](https://github.com/oenzoalmeida/consumo-energia) | Simulação de consumo, cálculos e aplicação web |
-| [Sistema de Estoque](https://github.com/oenzoalmeida/sistema-estoque-python) | Orientação a objetos, regras de estoque e evolução para web |
-| [Calculadora em Python](https://github.com/oenzoalmeida/calculadora-python) | Aprendizado em Python e evolução de interface |
+| [EnergyLab](https://github.com/oenzoalmeida/consumo-energia) | Simulador web de consumo e laboratório local de previsão diária |
+| [StockOpt](https://github.com/oenzoalmeida/sistema-estoque-python) | Controle de estoque na web e simulação local de reposição |
+| [NumeriLab](https://github.com/oenzoalmeida/calculadora-python) | Métodos numéricos, laboratório web e versão desktop em Tkinter |
 
 **Projetos com código privado:** PenteFino (análise de documentos PDF com integração de IA e processamento em segundo plano), Dona Joana Marmitaria (pedidos para negócio familiar), Cofre (gestão interna de credenciais) e MounTrack (acompanhamento de registros pessoais). Esses projetos são mencionados como experiência de desenvolvimento, sem expor código ou dados privados.
 
