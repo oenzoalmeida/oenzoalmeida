@@ -47,9 +47,9 @@ Laboratório interativo de rotas em grafos que roda inteiro no navegador: BFS, D
 
 [Ver código e documentação](https://github.com/oenzoalmeida/routelab) · [Acessar o laboratório](https://routelab-c6r.pages.dev)
 
-### [QueueFlow](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
+### [QueueDesk](https://github.com/oenzoalmeida/queueflow) · Atendimento em tempo real
 
-[![Prévia do QueueFlow](https://raw.githubusercontent.com/oenzoalmeida/queueflow/main/docs/screenshots/02-dashboard.png)](https://github.com/oenzoalmeida/queueflow#capturas-de-tela)
+[![Prévia do QueueDesk](https://raw.githubusercontent.com/oenzoalmeida/queueflow/main/docs/screenshots/02-dashboard.png)](https://github.com/oenzoalmeida/queueflow#capturas-de-tela)
 
 Sistema para emissão e chamada de senhas em estabelecimentos. Atendentes usam o painel operacional, enquanto totens e displays recebem as atualizações em tempo real.
 
@@ -71,9 +71,9 @@ Plataforma multiorganização de livro-razão em partidas dobradas e conciliaç�
 
 [Ver código e documentação](https://github.com/oenzoalmeida/ledgerflow) · [Acessar demonstração](https://ledgerflow-demo-oe-ecbweqg6engeg4hx.brazilsouth-01.azurewebsites.net)
 
-### [SyncFlow](https://github.com/oenzoalmeida/syncflow) · Fila de tarefas distribuída
+### [JobRelay](https://github.com/oenzoalmeida/syncflow) · Fila de tarefas distribuída
 
-[![Visão geral do SyncFlow](https://raw.githubusercontent.com/oenzoalmeida/syncflow/main/docs/syncflow/screenshots/desktop-visao-geral.png)](https://github.com/oenzoalmeida/syncflow)
+[![Visão geral do JobRelay](https://raw.githubusercontent.com/oenzoalmeida/syncflow/main/docs/syncflow/screenshots/desktop-visao-geral.png)](https://github.com/oenzoalmeida/syncflow)
 
 Plataforma distribuída de processamento de tarefas: filas com prioridades, agendamento, retentativas com backoff exponencial, recuperação de tarefas abandonadas, fila de falhas (DLQ) e painel responsivo. O PostgreSQL é a única infraestrutura de fila (FOR UPDATE SKIP LOCKED), sem Redis nem RabbitMQ.
 
@@ -112,7 +112,7 @@ Sistema que analisa fotos ou vídeos de kits e compara os objetos detectados com
 
 | Projeto | O que explora |
 | :--- | :--- |
-| [TaskFlow](https://github.com/oenzoalmeida/taskflow) | Tarefas, autenticação, API e persistência de dados |
+| [NexoPlan](https://github.com/oenzoalmeida/taskflow) | Tarefas, autenticação, API e persistência de dados |
 | [EnergyLab](https://github.com/oenzoalmeida/consumo-energia) | Simulador web de consumo e laboratório local de previsão diária |
 | [StockOpt](https://github.com/oenzoalmeida/sistema-estoque-python) | Controle de estoque na web e simulação local de reposição |
 | [NumeriLab](https://github.com/oenzoalmeida/calculadora-python) | Métodos numéricos, laboratório web e versão desktop em Tkinter |
